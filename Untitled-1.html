@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Jurnal Trading Harian</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📊 Jurnal Trading Harian</h1>
+
+    <div class="form">
+        <input type="date" id="tanggal">
+        <input type="text" id="pair" placeholder="Pair (EURUSD)">
+        <input type="number" id="lot" placeholder="Lot">
+        <input type="number" id="profit" placeholder="Profit / Loss">
+        <select id="result">
+            <option value="Win">Win</option>
+            <option value="Loss">Loss</option>
+        </select>
+        <textarea id="note" placeholder="Catatan Trading"></textarea>
+        <button onclick="simpan()">Simpan Jurnal</button>
+    </div>
+
+    <div class="stat">
+        <p>Total Trade: <span id="total">0</span></p>
+        <p>Winrate: <span id="winrate">0%</span></p>
+    </div>
+
+    <button class="download" onclick="downloadExcel()">⬇ Download Excel</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Tanggal</th>
+                <th>Pair</th>
+                <th>Lot</th>
+                <th>Profit</th>
+                <th>Result</th>
+                <th>Note</th>
+            </tr>
+        </thead>
+        <tbody id="table"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
